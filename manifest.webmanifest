@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Burger Machine Cashier POS",
+  "short_name": "BM POS",
+  "description": "Cashier point-of-sale: create orders, take payment in Order Hub, view history and manage the menu.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#d71920",
+  "theme_color": "#d71920",
+  "lang": "en-PH",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

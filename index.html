@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Burger Machine POS</title>
+<meta name="description" content="Cashier POS for Burger Machine: orders, payments, history and menu.">
+<meta name="theme-color" content="#d71920">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="update-banner" class="update-banner" hidden>
+  <span>A new version is ready.</span>
+  <button type="button" id="update-btn" class="btn small light">Update now</button>
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">🍔</span>
+    <span class="brand-text"><strong>Burger Machine</strong><small>Cashier POS</small></span>
+  </div>
+</header>
+
+<main id="view" tabindex="-1" aria-live="polite"></main>
+
+<button id="cartbar" class="cartbar" type="button" hidden></button>
+
+<nav class="nav" aria-label="Main navigation">
+  <button type="button" class="nav-btn" data-act="nav" data-tab="new"><span class="ico" aria-hidden="true">🍔</span><span class="lbl">New Order</span></button>
+  <button type="button" class="nav-btn" data-act="nav" data-tab="hub"><span class="ico" aria-hidden="true">🧾</span><span class="lbl">Order Hub</span><i class="nav-badge" id="hub-badge" hidden>0</i></button>
+  <button type="button" class="nav-btn" data-act="nav" data-tab="history"><span class="ico" aria-hidden="true">🕘</span><span class="lbl">History</span></button>
+  <button type="button" class="nav-btn" data-act="nav" data-tab="menu"><span class="ico" aria-hidden="true">⚙️</span><span class="lbl">Menu &amp; Prices</span></button>
+</nav>
+
+<div id="sheet-root"></div>
+<div id="modal-root"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="padding:20px;font-family:sans-serif">This app needs JavaScript. Please enable it in your browser.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>
